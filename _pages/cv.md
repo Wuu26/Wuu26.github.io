@@ -10,8 +10,6 @@ redirect_from:
 
 <div class="lang-en profile-content" lang="en" markdown="1">
 
-[Download CV (PDF)](/files/Ng_Insu_CV.pdf)
-
 ## Education
 
 **Peking University** — B.Sc. in Computer Science <span class="entry-date">2024.09 – Present</span>
