@@ -34,6 +34,7 @@
   .entry-date {
     display: inline-block;
     margin-left: 0.35em;
+    float: right;
     color: var(--global-text-color-light);
     font-size: 0.85em;
     font-variant-numeric: tabular-nums;
@@ -41,6 +42,7 @@
 
     @include breakpoint(max-width $medium) {
       display: block;
+      float: none;
       margin: 0.2em 0 0;
     }
   }
@@ -56,9 +58,10 @@
 
     li {
       margin: 0;
-      padding: 0.3em 0.8em;
-      border: 1px solid var(--global-border-color);
+      padding: 0.3em 0.85em;
       border-radius: 999px;
+      background: color-mix(in srgb, var(--global-base-color) 9%, transparent);
+      color: var(--global-text-color);
       font-size: 0.9em;
     }
   }
@@ -115,4 +118,41 @@
       margin-bottom: 0.4em;
     }
   }
+}
+
+/* CV: tighter entries, secondary detail lines in a quieter colour. */
+.profile-content.cv {
+  > h2:first-child {
+    margin-top: 0.4em;
+  }
+
+  > p {
+    margin: 1.1em 0 0.35em;
+  }
+
+  ul {
+    margin-top: 0;
+  }
+
+  li {
+    margin-bottom: 0.4em;
+  }
+}
+
+/* Sidebar name: keep the Chinese name in one piece. */
+.author__name-zh {
+  display: inline-block;
+  white-space: nowrap;
+  font-weight: 400;
+  color: var(--global-text-color-light);
+}
+
+.sidebar .author__name {
+  font-size: 1.1em;
+  line-height: 1.35;
+}
+
+.author__email span {
+  overflow-wrap: anywhere;
+  white-space: normal;
 }

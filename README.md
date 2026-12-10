@@ -6,7 +6,7 @@ Personal academic homepage of **NG Insu (吴彦澍)**.
 
 ## About
 
-Undergraduate student at Peking University, majoring in Intelligent Science and Technology and pursuing a dual degree in Business Administration. Interested in AI alignment, embodied intelligence, vision-language-action (VLA) models, and world models (WM). Currently conducting research under the supervision of Prof. Yaodong Yang at Peking University and working as a Research Intern at BAAI (since August 2026).
+Undergraduate student at Peking University, majoring in Intelligence Science and Technology and pursuing a dual degree in Business Administration. Interested in AI alignment, embodied intelligence, vision-language-action (VLA) models, and world models (WM). Currently conducting research under the supervision of Prof. Yaodong Yang at Peking University and working as a Research Intern at BAAI (since August 2026).
 
 ## Built with
 

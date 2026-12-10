@@ -23,14 +23,15 @@ repository               : "Wuu26/Wuu26.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "NG Insu (吴彦澍)"
+  name             : "NG Insu"
+  name_zh          : "吴彦澍"
   pronouns         :
-  bio              : "B.Sc. Computer Science student at PKU<br>Macau SAR, China"
-  bio_zh           : "北京大学计算机科学本科生<br>中国澳门特别行政区"
+  bio              : "Undergraduate at Peking University<br>From Macau SAR, China"
+  bio_zh           : "北京大学本科生<br>来自中国澳门特别行政区"
   location         : "Beijing, China"
   location_zh      : "中国北京"
-  employer         : "Peking University"
-  employer_zh      : "北京大学"
+  employer         : "Research Intern, BAAI"
+  employer_zh      : "智源研究院 科研实习生"
   uri              :
   email            : "wys@stu.pku.edu.cn"
 

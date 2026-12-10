@@ -3,17 +3,17 @@
     ========================================================================== */
 
 /* Color codes used for the theme */
-$primary-color              : #ffb3b8;
+$primary-color              : #f4a3a8;
 $gray                       : #7a8288;
 $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
 $light-gray                 : mix(#fff, $gray, 50%);
 
-$background                 : #474747;
+$background                 : #17171a;
 $background-light           : mix(#fff, $background, 80%);
 $background-lighter         : mix(#fff, $background, 90%);
-$text                       : #ffffff;
-$link                       : #ffb3b8;
+$text                       : #e9e7e4;
+$link                       : #f4a3a8;
 $link-dark                  : mix(#fff, $link, 40%);
 $link-light                 : mix(#fff, $link, 25%);
 
@@ -38,11 +38,11 @@ $sidebar-screen-min-width   : 1024px;
 html[data-theme="dark"] {
     --global-base-color                 : #{$primary-color};
     --global-bg-color                   : #{$background};
-    --global-footer-bg-color            : #{$background};
-    --global-border-color               : #{$light-gray};
-    --global-dark-border-color          : #{$background-light};
-    --global-code-background-color      : #fafafa;
-    --global-code-text-color            : #{$darker-gray};
+    --global-footer-bg-color            : #1e1e22;
+    --global-border-color               : #34343a;
+    --global-dark-border-color          : #2c2c31;
+    --global-code-background-color      : #24242a;
+    --global-code-text-color            : #{$text};
     --global-fig-caption-color          : #{$light-gray};
     --global-link-color                 : #{$link};
     --global-link-color-hover           : #{$link-dark};
@@ -50,6 +50,6 @@ html[data-theme="dark"] {
     --global-masthead-link-color        : #{$text};
     --global-masthead-link-color-hover  : #{$primary-color};
     --global-text-color                 : #{$text};
-    --global-text-color-light           : #cbd0d4;
-    --global-thead-color                : #{$background-lighter};
+    --global-text-color-light           : #a9a6a2;
+    --global-thead-color                : #24242a;
 }

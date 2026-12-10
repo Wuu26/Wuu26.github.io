@@ -8,11 +8,15 @@ redirect_from:
   - /about.html
 ---
 
+{% include base_path %}
+
 <div class="lang-en profile-content" lang="en" markdown="1">
 
-I am **NG Insu (吴彦澍)**, an undergraduate at Peking University, majoring in Intelligent Science and Technology (School of Electronics Engineering and Computer Science) with a dual degree in Business Administration (Guanghua School of Management).
+I am **NG Insu (吴彦澍)**, an undergraduate at Peking University, majoring in Intelligence Science and Technology (School of Electronics Engineering and Computer Science) with a dual degree in Business Administration (Guanghua School of Management).
 
 I am currently a Research Intern at the [Beijing Academy of Artificial Intelligence (BAAI)](https://www.baai.ac.cn), working under the supervision of [Prof. Yaodong Yang](https://yangyaodong.com/en/) at Peking University. I am a recipient of the Macau SAR Government's Scholarship Scheme for Studying in Top Higher Education Institutions.
+
+My full education, experience and activities are listed in my [CV]({{ base_path }}/cv/).
 
 ## Research Interests
 
@@ -45,6 +49,8 @@ Applied WGAN-GP with a 3D CNN and Squeeze-and-Excitation attention for voxel-bas
 我是**吴彦澍（NG Insu）**，北京大学本科生，主修智能科学与技术（信息科学技术学院），同时攻读工商管理（光华管理学院）双学位。
 
 目前，我在[北京智源人工智能研究院（BAAI）](https://www.baai.ac.cn)担任科研实习生，并在北京大学[杨耀东老师](https://yangyaodong.com/en/)的指导下开展研究。我是澳门特区政府「资助于顶尖学府就读奖学金」获得者。
+
+完整的教育背景、经历与活动见[简历]({{ base_path }}/cv/)。
 
 ## 研究兴趣
 

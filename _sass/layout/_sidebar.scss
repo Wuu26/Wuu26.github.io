@@ -326,6 +326,12 @@
 
 /* Show mobile contact links directly below the profile. */
 @media screen and (max-width: ($large - 1px)) {
+  /* The navigation script pads the sidebar for a fixed header; not needed here. */
+  .sidebar {
+    margin-top: 0;
+    padding-top: 0 !important;
+  }
+
   .author-profile {
     display: grid;
     grid-template-columns: 72px minmax(0, 1fr);
