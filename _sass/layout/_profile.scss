@@ -44,4 +44,79 @@
       margin: 0.2em 0 0;
     }
   }
+
+  /* Research interests shown as tags. */
+  .tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    margin: 0 0 1em;
+    padding: 0;
+    list-style: none;
+
+    li {
+      margin: 0;
+      padding: 0.3em 0.8em;
+      border: 1px solid var(--global-border-color);
+      border-radius: 999px;
+      background: var(--global-code-background-color);
+      font-size: 0.9em;
+    }
+  }
+
+  /* Featured project. To add a picture, put an <img class="project-thumb"> first
+     inside the card and add the class "has-thumb" to the card. */
+  .project-card {
+    margin: 0 0 1.25em;
+    padding: 1em 1.1em;
+    border: 1px solid var(--global-border-color);
+    border-radius: 8px;
+
+    p {
+      margin: 0 0 0.5em;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    &.has-thumb {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 1.25em;
+      align-items: start;
+
+      @include breakpoint(max-width $medium) {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+
+  .project-thumb {
+    width: 100%;
+    border-radius: 6px;
+  }
+
+  .project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+
+    a {
+      padding: 0.15em 0.7em;
+      border: 1px solid var(--global-link-color);
+      border-radius: 4px;
+      font-size: 0.8em;
+      text-decoration: none;
+    }
+  }
+
+  .compact-list {
+    padding: 0;
+    list-style: none;
+
+    li {
+      margin-bottom: 0.4em;
+    }
+  }
 }
