@@ -1,0 +1,7 @@
+# Short news items for the homepage. The News section stays hidden while this list
+# is empty, and shows the 5 newest entries otherwise. Newest first. Example:
+#
+# - date: "2027.03"
+#   text: "Our paper was accepted to ..."
+#   text_zh: "我们的论文被 ... 接收"
+[]

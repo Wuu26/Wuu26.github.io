@@ -1,0 +1,9 @@
+{%- comment -%} Homepage news from site.data.news; prints nothing while the list is empty. {%- endcomment -%}
+{%- if site.data.news and site.data.news.size > 0 -%}
+<h2>{% if include.lang == "zh" %}动态{% else %}News{% endif %}</h2>
+<ul class="news-list">
+{%- for item in site.data.news limit: 5 -%}
+  <li><span class="news__date">{{ item.date }}</span><span class="news__text">{% if include.lang == "zh" %}{{ item.text_zh | default: item.text | markdownify | remove: "<p>" | remove: "</p>" }}{% else %}{{ item.text | markdownify | remove: "<p>" | remove: "</p>" }}{% endif %}</span></li>
+{%- endfor -%}
+</ul>
+{%- endif -%}

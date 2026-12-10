@@ -1,0 +1,33 @@
+{%- comment -%}
+  Renders site.data.publications. Parameters:
+    lang      "en" or "zh"
+    selected  true to list only entries marked `selected: true`
+    heading   optional section heading (printed only when there is something to list)
+{%- endcomment -%}
+{%- assign pubs = site.data.publications -%}
+{%- if include.selected and pubs -%}{%- assign pubs = pubs | where: "selected", true -%}{%- endif -%}
+{%- if pubs and pubs.size > 0 -%}
+{% if include.heading %}<h2>{{ include.heading }}</h2>{% endif %}
+<ul class="pub-list">
+{%- for pub in pubs -%}
+  <li class="pub{% if pub.image %} has-thumb{% endif %}">
+    {%- if pub.image -%}<img class="pub__thumb" src="{{ pub.image | prepend: base_path }}" alt="" loading="lazy">{%- endif -%}
+    <div class="pub__body">
+      <div class="pub__title">{{ pub.title }}</div>
+      <div class="pub__authors">{{ pub.authors | markdownify | remove: "<p>" | remove: "</p>" }}</div>
+      <div class="pub__venue">
+        {%- if include.lang == "zh" -%}{{ pub.venue_zh | default: pub.venue }}{%- else -%}{{ pub.venue }}{%- endif -%}
+        {%- assign note = pub.note -%}
+        {%- if include.lang == "zh" and pub.note_zh -%}{%- assign note = pub.note_zh -%}{%- endif -%}
+        {%- if note -%}<span class="pub__note">{{ note }}</span>{%- endif -%}
+      </div>
+      {%- if pub.links -%}
+      <div class="project-links">
+        {%- for link in pub.links -%}<a href="{{ link.url }}">{{ link.label }}</a>{%- endfor -%}
+      </div>
+      {%- endif -%}
+    </div>
+  </li>
+{%- endfor -%}
+</ul>
+{%- endif -%}

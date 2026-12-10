@@ -1,0 +1,19 @@
+# Publications shown on /publications/ and (when `selected: true`) on the homepage.
+# While this list is empty the Publications page shows its placeholder text and the
+# homepage shows no publications section. Newest first. To add a paper, replace the
+# `[]` below with entries like this:
+#
+# - title: "Paper Title"
+#   authors: "First Author, **NG Insu**, Last Author"   # ** ** marks your own name
+#   venue: "NeurIPS 2027"
+#   venue_zh: "NeurIPS 2027"          # optional, defaults to venue
+#   note: "Oral"                       # optional (award, oral, under review ...)
+#   note_zh: "口头报告"                # optional
+#   selected: true                     # also show on the homepage
+#   image: "/images/papers/example.jpg" # optional thumbnail, about 360px wide
+#   links:
+#     - label: "Paper"
+#       url: "https://arxiv.org/abs/xxxx.xxxxx"
+#     - label: "Code"
+#       url: "https://github.com/Wuu26/..."
+[]

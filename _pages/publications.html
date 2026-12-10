@@ -6,10 +6,22 @@ permalink: /publications/
 author_profile: true
 ---
 
-<div class="lang-en" lang="en">
-  <p>I have not yet published any academic papers. I am actively working toward my first publication — stay tuned.</p>
+{% include base_path %}
+{% assign has_pubs = false %}
+{% if site.data.publications and site.data.publications.size > 0 %}{% assign has_pubs = true %}{% endif %}
+
+<div class="lang-en profile-content" lang="en">
+  {% if has_pubs %}
+    {% include publication-list.html lang="en" %}
+  {% else %}
+    <p>I have not published any academic papers yet. I am working toward my first publication, and it will be listed here.</p>
+  {% endif %}
 </div>
 
-<div class="lang-zh" lang="zh-CN" hidden>
-  <p>我目前还没有发表学术论文，正在朝着第一篇论文努力，敬请期待！</p>
+<div class="lang-zh profile-content" lang="zh-CN" hidden>
+  {% if has_pubs %}
+    {% include publication-list.html lang="zh" %}
+  {% else %}
+    <p>我目前还没有发表学术论文，正在为第一篇论文努力，发表后会列在这里。</p>
+  {% endif %}
 </div>

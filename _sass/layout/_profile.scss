@@ -191,3 +191,93 @@
     padding-right: 0;
   }
 }
+
+/* Secondary line under a CV entry (an earlier role, for example). */
+.profile-content .entry-sub {
+  display: block;
+  clear: both;
+  color: var(--global-text-color-light);
+  font-size: 0.92em;
+}
+
+/* Publications and news: used once _data/publications.yml / _data/news.yml have entries. */
+.profile-content .pub-list,
+.profile-content .news-list {
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+}
+
+.profile-content .pub {
+  margin-bottom: 1.25em;
+
+  &.has-thumb {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 1.25em;
+    align-items: start;
+
+    @include breakpoint(max-width $medium) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+.pub__thumb {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.pub__title {
+  font-weight: 600;
+}
+
+.pub__authors,
+.pub__venue {
+  font-size: 0.92em;
+}
+
+.pub__venue {
+  margin-bottom: 0.4em;
+  color: var(--global-text-color-light);
+  font-style: italic;
+}
+
+.pub__note {
+  margin-left: 0.6em;
+  color: var(--global-base-color);
+  font-style: normal;
+  font-weight: 600;
+}
+
+.profile-content .news-list li {
+  display: grid;
+  grid-template-columns: 5em minmax(0, 1fr);
+  gap: 1em;
+  margin-bottom: 0.4em;
+}
+
+.news__date {
+  color: var(--global-text-color-light);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Keep the footer at the bottom of the window on short pages. */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+#main {
+  flex: 1 0 auto;
+  width: 100%;
+  margin-bottom: 3em;
+}
+
+.page__footer {
+  float: none;
+  flex: none;
+}

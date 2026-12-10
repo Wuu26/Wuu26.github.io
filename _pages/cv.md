@@ -53,9 +53,9 @@ redirect_from:
 
 ## Leadership & Activities
 
-- **Beijing Universities Macau Students Football Team** · President <span class="entry-date">2025.09 – Present</span><br>Vice President, 2024.09 – 2025.09
+- **Beijing Universities Macau Students Football Team** · President <span class="entry-date">2025.09 – Present</span><span class="entry-sub">Vice President, 2024.09 – 2025.09</span>
 - **Macau Students Association in Beijing (澳生之家)** · Deputy Director, Sports & Culture Department <span class="entry-date">2025.09 – Present</span>
-- **PKU Office of International Relations (HK, Macau & Taiwan Affairs)** · Member, HK/Macau/Taiwan Development Center <span class="entry-date">2025.09 – Present</span><br>Member, International Programs Center, 2024.09 – 2025.09
+- **PKU Office of International Relations (HK, Macau & Taiwan Affairs)** · Member, HK/Macau/Taiwan Development Center <span class="entry-date">2025.09 – Present</span><span class="entry-sub">Member, International Programs Center, 2024.09 – 2025.09</span>
 - **Peking University Student Union** · Member, Rights & Proposals Department <span class="entry-date">2025.09 – Present</span>
 
 </div>
@@ -106,9 +106,9 @@ redirect_from:
 
 ## 领导与活动
 
-- **北京高校澳生足球队** · 队长 <span class="entry-date">2025.09 – 至今</span><br>副队长，2024.09 – 2025.09
+- **北京高校澳生足球队** · 队长 <span class="entry-date">2025.09 – 至今</span><span class="entry-sub">副队长，2024.09 – 2025.09</span>
 - **澳生之家** · 文体部副部长 <span class="entry-date">2025.09 – 至今</span>
-- **北京大学国际暨港澳台事务学生秘书处** · 港澳台发展中心干事 <span class="entry-date">2025.09 – 至今</span><br>国际项目中心干事，2024.09 – 2025.09
+- **北京大学国际暨港澳台事务学生秘书处** · 港澳台发展中心干事 <span class="entry-date">2025.09 – 至今</span><span class="entry-sub">国际项目中心干事，2024.09 – 2025.09</span>
 - **北京大学学生会** · 权益与提案部成员 <span class="entry-date">2025.09 – 至今</span>
 
 </div>
