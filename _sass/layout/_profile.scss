@@ -156,3 +156,38 @@
   overflow-wrap: anywhere;
   white-space: normal;
 }
+
+/* Desktop layout: a fixed-width profile column next to the content, so the
+   sidebar never gets narrower than its text and always sits beside the page. */
+@include breakpoint($large) {
+  #main {
+    display: flex;
+    align-items: flex-start;
+    gap: 3em;
+
+    &::after {
+      display: none;
+    }
+  }
+
+  #main > .sidebar {
+    flex: 0 0 210px;
+    float: none;
+    width: 210px;
+    max-width: none;
+    margin-right: 0;
+    padding-right: 0;
+  }
+
+  #main > .page,
+  #main > .archive {
+    flex: 1 1 0;
+    float: none;
+    width: auto;
+    min-width: 0;
+    max-width: 780px;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}

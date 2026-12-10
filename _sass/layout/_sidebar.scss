@@ -17,12 +17,20 @@
     margin-top: 1em;
   }
 
-  @media screen and (min-width: $sidebar-screen-min-width) {
-    max-height: calc(100vh - #{$masthead-height});
-    overflow-y: auto;               // Add scrollbar if the sidebar is too long
+  @include breakpoint($large) {
+    padding-top: 0 !important;      // Override the navigation script's fixed-sidebar padding
+  }
+
+  /* Follow the page while scrolling only when the window is tall enough to show
+     the whole profile; otherwise scroll with the page. No inner scrollbar, so
+     nothing in the sidebar is ever clipped. */
+  @media screen and (min-width: $large) and (min-height: 680px) {
     position: sticky;
     top: $masthead-height;
-    padding-top: 0 !important;      // Override the navigation script's fixed-sidebar padding
+  }
+
+  @media screen and (min-width: $large) and (max-height: 679px) {
+    position: static !important;
   }
 
   @include breakpoint($large) {
@@ -195,8 +203,32 @@
 
 .sidebar .author__desktop {
   display: none;
-  @media screen and (min-width: 1024px) {
+  @include breakpoint($large) {
     display: block;
+  }
+}
+
+/* Desktop sidebar: let long lines wrap under their text instead of being cut off. */
+@include breakpoint($large) {
+  .sidebar .author__urls li {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .sidebar .author__urls li,
+  .sidebar .author__urls li a {
+    display: flex;
+    align-items: baseline;
+  }
+
+  .sidebar .author__urls li > i,
+  .sidebar .author__urls li a > i {
+    flex: none;
+  }
+
+  .sidebar .author__urls li.author__desktop {
+    margin-bottom: 5px;
+    padding: 2px 0;
   }
 }
 
