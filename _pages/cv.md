@@ -11,7 +11,7 @@ redirect_from:
 
 ## Education
 
-**Peking University** · Undergraduate <span class="entry-date">2024.09 – Present</span>
+**Peking University** · Undergraduate <span class="entry-date">2024.09 – 2028 (expected)</span>
 - Major: Intelligence Science and Technology, School of Electronics Engineering and Computer Science
 - Dual Degree: Business Administration, Guanghua School of Management
 
@@ -63,7 +63,7 @@ redirect_from:
 
 ## 教育背景
 
-**北京大学** · 本科在读 <span class="entry-date">2024.09 – 至今</span>
+**北京大学** · 本科在读 <span class="entry-date">2024.09 – 2028（预计）</span>
 - 主修：智能科学与技术，信息科学技术学院
 - 双学位：工商管理，光华管理学院
 
